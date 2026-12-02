@@ -47,7 +47,7 @@ Some repositories are private while work is in progress; the links only work for
 
 | Repository | What | WP |
 |---|---|---|
-| [opennatureai_sinr_experiments](https://github.com/Vizzuality/opennatureai_sinr_experiments) | Main research repository: interactive refitting around a SINR prior with satellite embeddings and uncertainty; Swiss, English and New South Wales pilots; baselines against Maxent and other standard methods; demo apps | PT2–PT5 |
+| [opennatureai_sinr_experiments](https://github.com/Vizzuality/opennatureai_sinr_experiments) | Research repository: interactive refitting around a SINR prior with satellite embeddings and uncertainty; Swiss, English and New South Wales pilots; baselines against Maxent and other standard methods; demo apps | PT2–PT5 |
 | [sdm-webgpu](https://github.com/Vizzuality/sdm-webgpu) | SINR running on WebGPU inside a deck.gl-raster map: species ranges computed in the browser as the map renders | PT4, PT5 |
 | OpenRanges Map | *Planned:* comparison pipeline and website for species range products | PT2, PT4, PT6 |
 
